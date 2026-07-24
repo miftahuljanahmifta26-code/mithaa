@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Personal Website | Miftahul Janah</title>
+<link rel="icon" type="image/png" href="favicon.png">
+</head>
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#fff9c4,#ffe082,#ffd54f);
+    color:#333;
+}
+
+/* Navbar */
+nav{
+    background:#f9a825;
+    padding:18px;
+    text-align:center;
+    position:sticky;
+    top:0;
+    box-shadow:0 3px 8px rgba(0,0,0,.2);
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+    margin:0 20px;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#4e342e;
+}
+
+/* Hero */
+.hero{
+    text-align:center;
+    padding:50px 20px;
+}
+
+.hero img{
+    width:220px;
+    height:220px;
+    border-radius:50%;
+    border:8px solid white;
+    box-shadow:0 5px 20px rgba(0,0,0,.3);
+    transition:.5s;
+}
+
+.hero img:hover{
+    transform:scale(1.05);
+}
+
+.hero h1{
+    margin-top:20px;
+    font-size:40px;
+    color:#5d4037;
+}
+
+.hero p{
+    font-size:20px;
+    color:#6d4c41;
+}
+
+/* Card */
+.container{
+    width:90%;
+    max-width:1100px;
+    margin:auto;
+}
+
+.card{
+    background:white;
+    margin:25px 0;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 8px 20px rgba(0,0,0,.15);
+}
+
+.card h2{
+    color:#f9a825;
+    margin-bottom:15px;
+}
+
+/* Table */
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:20px;
+}
+
+th{
+    background:#fbc02d;
+    color:white;
+    padding:15px;
+    font-size:18px;
+}
+
+td{
+    padding:18px;
+    background:#fffde7;
+}
+
+ul{
+    margin-left:20px;
+    line-height:30px;
+}
+
+/* Button */
+.btn{
+    display:inline-block;
+    margin-top:25px;
+    padding:14px 30px;
+    background:#fbc02d;
+    color:white;
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:bold;
+    transition:.4s;
+}
+
+.btn:hover{
+    background:#f57f17;
+    transform:translateY(-3px);
+}
+
+/* Footer */
+footer{
+    margin-top:40px;
+    background:#f9a825;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+/* Responsive */
+@media(max-width:768px){
+    nav a{
+        display:block;
+        margin:12px 0;
+    }
+
+    .hero h1{
+        font-size:30px;
+    }
+
+    table{
+        font-size:14px;
+    }
+}
+</style>
+
+</head>
+
+<body>
+
+<nav>
+<a href="index.html">🏠 Home</a>
+<a href="cv-mitha.pdf">📄 Download CV</a>
+<a href="contact.html">📞 Contact</a>
+<a href="about.html">👤 About Me</a>
+</nav>
+
+<section class="hero">
+<img src="image/foto-profile.jpg" alt="Foto Profil" class="profile">
+<h1>Miftahul Janah</h1>
+<p>🐄 Mahasiswa Polbangtan Gowa | Jurusan Peternakan</p>
+
+<a href="#" class="btn">Lihat Profil</a>
+</section>
+
+<div class="container">
+
+<div class="card">
+<h2>👋 Tentang Saya</h2>
+
+<p>
+Halo! Saya <b>Miftahul Janah</b>, kerap disapa <b>Mitha</b> mahasiswa Politeknik Pembangunan Pertanian
+(Polbangtan) Gowa Jurusan Peternakan.
+Saya memiliki ketertarikan pada dunia peternakan,
+teknologi pertanian, serta pengembangan website.
+Saat ini saya sedang mempelajari HTML, CSS, dan JavaScript
+untuk membuat website yang menarik dan modern.
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>💡 Skill & Pengalaman</h2>
+
+<table border="1">
+
+<tr>
+<th>Skill</th>
+<th>Pengalaman</th>
+</tr>
+
+<tr>
+
+<td>
+
+<ul>
+<li>⭐⭐⭐⭐ HTML</li>
+<li>⭐⭐ CSS</li>
+<li>⭐⭐ JavaScript</li>
+<li>⭐⭐ Microsoft Office</li>
+<li>⭐⭐ Penyuluhan Peternakan</li>
+</ul>
+
+</td>
+
+<td>
+
+<ul>
+<li>Praktik Kerja Lapangan (PKL)</li>
+<li>Penyuluhan Peternakan</li>
+<li>Presentasi Ilmiah</li>
+<li>Pembuatan Laporan</li>
+<li>Belajar Web Development</li>
+</ul>
+
+</td>
+
+</tr>
+
+</table>
+
+</div>
+
+<div class="card">
+
+<h2>🎯 Motto</h2>
+
+<p style="font-size:18px; text-align:center;">
+<i>
+"Belajar hari ini, berkembang setiap hari, dan memberikan manfaat
+bagi masyarakat melalui ilmu pengetahuan."
+</i>
+</p>
+
+</div>
+
+</div>
+
+<footer>
+
+<p>
+© 2026 <b>Miftahul Janah</b> | Personal Website
+</p>
+
+</footer>
+
+</body>
+</html>

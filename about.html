@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Me | Miftahul Janah</title>
+<link rel="icon" type="image/png" href="favicon.png">
+</head>
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Comic Sans MS', cursive;
+}
+
+body{
+background:linear-gradient(180deg,#FFF9C4,#FFF176,#FFE082);
+overflow-x:hidden;
+}
+
+/* Awan */
+
+.cloud{
+position:absolute;
+font-size:45px;
+animation:jalan 25s linear infinite;
+opacity:0.8;
+}
+
+.cloud:nth-child(1){
+top:20px;
+left:-100px;
+}
+
+.cloud:nth-child(2){
+top:120px;
+left:-300px;
+animation-duration:35s;
+}
+
+@keyframes jalan{
+0%{
+transform:translateX(0);
+}
+100%{
+transform:translateX(1800px);
+}
+}
+
+/* Navbar */
+
+nav{
+background:#FFD54F;
+padding:18px;
+text-align:center;
+box-shadow:0 4px 10px rgba(0,0,0,.2);
+}
+
+nav a{
+text-decoration:none;
+color:#6D4C41;
+font-weight:bold;
+margin:20px;
+font-size:18px;
+}
+
+nav a:hover{
+color:white;
+}
+
+/* Card */
+
+.card{
+
+width:85%;
+max-width:900px;
+margin:60px auto;
+background:white;
+padding:40px;
+border-radius:35px;
+text-align:center;
+box-shadow:0 10px 25px rgba(0,0,0,.2);
+
+}
+
+h1{
+
+font-size:45px;
+color:#F9A825;
+margin-bottom:20px;
+
+}
+
+p{
+
+font-size:19px;
+line-height:35px;
+color:#555;
+
+}
+
+/* Emoji */
+
+.emoji{
+
+font-size:40px;
+margin:10px;
+
+}
+
+/* Video */
+
+video{
+
+margin-top:30px;
+width:290px;
+height:520px;
+border-radius:25px;
+border:8px solid #FFD54F;
+box-shadow:0 10px 25px rgba(0,0,0,.25);
+
+}
+
+/* Tombol */
+
+.btn{
+
+display:inline-block;
+margin-top:30px;
+padding:15px 35px;
+background:#FFCA28;
+border-radius:40px;
+text-decoration:none;
+font-size:20px;
+color:#6D4C41;
+font-weight:bold;
+transition:.3s;
+
+}
+
+.btn:hover{
+
+background:#F57F17;
+color:white;
+transform:scale(1.08);
+
+}
+
+/* Footer */
+
+footer{
+
+margin-top:50px;
+background:#FFD54F;
+padding:20px;
+text-align:center;
+font-weight:bold;
+color:#6D4C41;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="cloud">☁️</div>
+<div class="cloud">☁️</div>
+
+<nav>
+
+<a href="index.html">🏠 Home</a>
+<a href="#">📄 CV</a>
+<a href="contact.html">💌 Contact</a>
+<a href="about.html">🌻 About</a>
+
+</nav>
+
+<div class="card">
+
+<div class="emoji">
+🌻🐣🐝🌼💛
+</div>
+
+<h1>Hai... Aku Miftahul Janah 🌸</h1>
+
+<p>
+Halo semuanya! 👋💛
+Aku adalah mahasiswa <b>Polbangtan Gowa</b> Jurusan Peternakan 🐄🐐.
+Aku senang belajar tentang peternakan, teknologi, dan membuat website yang lucu serta menarik. ✨
+</p>
+
+<p>
+Saat ini aku sedang belajar HTML, CSS, dan JavaScript agar bisa menjadi web developer yang kreatif. 💻🌼
+Semoga setiap hari bisa terus belajar hal-hal baru dan memberikan manfaat bagi banyak orang, Berikut Simak video lengkap tentang saya. 🌈
+</p>
+<p>
+<video controls width="290">
+    <source src="video/video-about.mp4" type="video/mp4">
+    Browser Anda tidak mendukung video.
+</video>
+</p>
+<br>
+
+<a href="index.html" class="btn">
+🏡 Kembali ke Home
+</a>
+
+</div>
+
+<footer>
+
+🌼 Made with 💛 by Miftahul Janah 🌼
+
+</footer>
+
+</body>
+</html>

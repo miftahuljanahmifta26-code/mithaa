@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Me | Miftahul Janah</title>
+<link rel="icon" type="image/png" href="favicon.png">
+</head>
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Comic Sans MS', cursive;
+}
+
+body{
+background:linear-gradient(180deg,#FFF9C4,#FFF59D,#FFE082);
+overflow:hidden;
+}
+
+/* Dekorasi */
+
+.sun{
+position:absolute;
+top:30px;
+right:40px;
+font-size:70px;
+animation:putar 8s linear infinite;
+}
+
+@keyframes putar{
+100%{
+transform:rotate(360deg);
+}
+}
+
+.cloud{
+position:absolute;
+font-size:45px;
+animation:awan 20s linear infinite;
+}
+
+.cloud:nth-child(2){
+top:30px;
+left:-100px;
+}
+
+.cloud:nth-child(3){
+top:120px;
+left:-250px;
+animation-duration:30s;
+}
+
+@keyframes awan{
+
+0%{
+transform:translateX(0);
+}
+
+100%{
+transform:translateX(1800px);
+}
+
+}
+
+.bee{
+position:absolute;
+font-size:35px;
+top:180px;
+left:-100px;
+animation:lebah 15s linear infinite;
+}
+
+@keyframes lebah{
+
+0%{
+transform:translateX(0);
+}
+
+50%{
+transform:translate(900px,-40px);
+}
+
+100%{
+transform:translate(1800px,20px);
+}
+
+}
+
+/* Navbar */
+
+nav{
+
+background:#FFD54F;
+padding:18px;
+text-align:center;
+box-shadow:0 4px 10px rgba(0,0,0,.2);
+
+}
+
+nav a{
+
+text-decoration:none;
+color:#6D4C41;
+margin:20px;
+font-weight:bold;
+font-size:18px;
+transition:.3s;
+
+}
+
+nav a:hover{
+
+color:white;
+
+}
+
+/* Card */
+
+.card{
+
+width:90%;
+max-width:650px;
+margin:70px auto;
+background:white;
+padding:40px;
+border-radius:35px;
+box-shadow:0 10px 30px rgba(0,0,0,.2);
+text-align:center;
+
+}
+
+.card h1{
+
+font-size:40px;
+color:#F9A825;
+margin-bottom:15px;
+
+}
+
+.card p{
+
+color:#666;
+margin-bottom:30px;
+font-size:18px;
+
+}
+
+/* Input */
+
+input,
+textarea{
+
+width:100%;
+padding:15px;
+margin:12px 0;
+border:none;
+border-radius:18px;
+background:#FFF8E1;
+font-size:16px;
+outline:none;
+transition:.3s;
+
+}
+
+input:focus,
+textarea:focus{
+
+background:#FFF176;
+transform:scale(1.02);
+
+}
+
+/* Tombol */
+
+button{
+
+background:#FBC02D;
+color:white;
+padding:15px 35px;
+border:none;
+border-radius:40px;
+font-size:18px;
+cursor:pointer;
+transition:.3s;
+margin-top:15px;
+
+}
+
+button:hover{
+
+background:#F57F17;
+transform:scale(1.08);
+
+}
+
+/* Footer */
+
+footer{
+
+margin-top:40px;
+background:#FFD54F;
+padding:20px;
+text-align:center;
+font-weight:bold;
+color:#6D4C41;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="sun">🌞</div>
+<div class="cloud">☁️</div>
+<div class="cloud">☁️</div>
+<div class="bee">🐝</div>
+
+<nav>
+
+<a href="index.html">🏠 Home</a>
+
+<a href="cv-mitha.pdf">📄 Download CV</a>
+
+<a href="contact.html">💌 Contact</a>
+
+<a href="about.html">🌼 About Me</a>
+
+</nav>
+
+<div class="card">
+
+<h1>💌 Contact Me</h1>
+
+<p>
+Terima kasih telah mengunjungi website saya. 🌻<br>
+Silakan kirim pesan atau pertanyaan melalui formulir di bawah ini.
+</p>
+
+<form>
+
+<input
+type="email"
+placeholder="📧 Masukkan Email Anda"
+required>
+
+<textarea
+rows="6"
+placeholder="💬 Tulis pesan Anda di sini..."
+required></textarea>
+
+<button type="submit">
+💛 Kirim Pesan
+</button>
+
+</form>
+
+</div>
+
+<footer>
+
+🌼 Made with 💛 by Miftahul Janah 🌼
+
+</footer>
+
+</body>
+
+</html>
